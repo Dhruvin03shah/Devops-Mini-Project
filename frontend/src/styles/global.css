@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0f172a;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #f5fbff 0%, #e9f5fb 45%, #fdfefe 100%);
+}
+
+.gradient-border {
+  position: relative;
+  border-radius: 1.5rem;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(130deg, #0c9fd6, #7ad3ff, #0f4c75);
+  z-index: -1;
+  border-radius: inherit;
+  animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+

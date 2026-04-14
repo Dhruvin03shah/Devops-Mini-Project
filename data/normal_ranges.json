@@ -1,0 +1,13 @@
+{
+  "hb": { "unit": "g/dL", "min": 12.0, "max": 16.0 },
+  "hemoglobin": { "unit": "g/dL", "min": 12.0, "max": 16.0 },
+  "wbc": { "unit": "cells/uL", "min": 4000, "max": 11000 },
+  "platelets": { "unit": "10^3/uL", "min": 150, "max": 450 },
+  "glucose": { "unit": "mg/dL", "min": 70, "max": 140 },
+  "tsh": { "unit": "uIU/mL", "min": 0.4, "max": 4.0 },
+  "hdl": { "unit": "mg/dL", "min": 40, "max": 60 },
+  "ldl": { "unit": "mg/dL", "min": 0, "max": 100 },
+  "triglycerides": { "unit": "mg/dL", "min": 0, "max": 150 },
+  "vitamin d3": { "unit": "ng/mL", "min": 30, "max": 100 }
+}
+

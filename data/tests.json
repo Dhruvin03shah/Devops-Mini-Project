@@ -1,0 +1,23 @@
+{
+  "blood_tests": [
+    "cbc",
+    "complete blood count",
+    "tsh",
+    "thyroid stimulating hormone",
+    "lipid profile",
+    "lft",
+    "liver function test"
+  ],
+  "urine_tests": [
+    "urine routine",
+    "urine culture",
+    "urinalysis"
+  ],
+  "radiology_scans": [
+    "mri",
+    "ct",
+    "x-ray",
+    "ultrasound"
+  ]
+}
+
